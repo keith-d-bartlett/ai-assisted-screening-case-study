@@ -29,7 +29,7 @@ The practice dataset was reused during development, not held out for independent
 
 ## Prototype demonstration
 
-!\[Aggregate results from a ten-record fictional demonstration](images/demo-results.png)
+![Aggregate results from a ten-record fictional demonstration](images/demo-results.png)
 
 *Actual cropped screenshot of Version 7 running ten newly created fictional records after course submission. Five recommendations were Proceed and five Reject. This demonstration is separate from the original course evaluation. Individual records, detailed rules and source code are not shown.*
 
